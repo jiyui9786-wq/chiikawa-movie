@@ -6,11 +6,11 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(({command}) => {
   return {
-    // GitHub Pages 배포용 base 경로 (AI Studio 개발 서버 미리보기에서는 루트 '/' 유지)
+    // GitHub Pages 배포 시 저장소 경로와 무관하게 리소스가 로드되도록 상대 경로('./') 사용 (AI Studio 개발 서버 미리보기에서는 루트 '/' 유지)
     base:
       process.env.DISABLE_HMR === 'true' && command === 'serve'
         ? '/'
-        : '/chiikawa-movie/',
+        : './',
     plugins: [
       react(),
       tailwindcss(),
