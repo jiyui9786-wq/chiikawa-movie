@@ -79,7 +79,7 @@ export function HeroSection({ isNightMode, onToggleMood, onOpenTrailer }: HeroSe
           <div className="max-w-[420px] mx-auto rounded-[26px] border border-day-border dark:border-night-border bg-white/90 dark:bg-night-card/90 backdrop-blur-sm p-3 sm:p-4 shadow-sm transition-colors">
             <div className="relative aspect-[2/3] w-full rounded-[18px] overflow-hidden bg-[#0A1629]">
               <img
-                src="/assets/aistudio/____73c63da8.webp"
+                src={`${import.meta.env.BASE_URL}assets/aistudio/____73c63da8.webp`}
                 alt="극장판 치이카와: 인어 섬의 비밀 공식 포스터"
                 referrerPolicy="no-referrer"
                 className="w-full h-full object-cover object-center"

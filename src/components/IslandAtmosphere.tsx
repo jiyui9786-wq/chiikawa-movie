@@ -1,7 +1,7 @@
 import { useState } from 'react';
 
-const DAY_BACKDROP_SRC = '/src/assets/images/chiikawa_day_island_bg_1797338852494.jpg';
-const NIGHT_BACKDROP_SRC = '/src/assets/images/chiikawa_night_island_bg_1797338853172.jpg';
+const DAY_BACKDROP_SRC = `${import.meta.env.BASE_URL}src/assets/images/chiikawa_day_island_bg_1797338852494.jpg`;
+const NIGHT_BACKDROP_SRC = `${import.meta.env.BASE_URL}src/assets/images/chiikawa_night_island_bg_1797338853172.jpg`;
 
 export function IslandAtmosphere({ isNightMode }: { isNightMode: boolean }) {
   const [dayImgFailed, setDayImgFailed] = useState(false);

@@ -4,8 +4,13 @@ import fs from 'fs';
 import path from 'path';
 import {defineConfig} from 'vite';
 
-export default defineConfig(() => {
+export default defineConfig(({command}) => {
   return {
+    // GitHub Pages 배포용 base 경로 (AI Studio 개발 서버 미리보기에서는 루트 '/' 유지)
+    base:
+      process.env.DISABLE_HMR === 'true' && command === 'serve'
+        ? '/'
+        : '/chiikawa-movie/',
     plugins: [
       react(),
       tailwindcss(),

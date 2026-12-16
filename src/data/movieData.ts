@@ -89,7 +89,7 @@ export const MAIN_CHARACTERS: CharacterProfile[] = [
     roleLabel: '소심하지만 다정한 주인공',
     description:
       '겁이 많고 눈물도 잦지만, 소중한 친구가 위험에 처하면 작은 몸으로 조용히 용기를 내어 한 걸음 내딛습니다.',
-    imageUrl: '/assets/aistudio/_____04c90e44.webp',
+    imageUrl: `${import.meta.env.BASE_URL}assets/aistudio/_____04c90e44.webp`,
     frameBgClass: 'from-[#FFF1F0] to-[#FCE5DF] dark:from-[#1D2A44] dark:to-[#131F35]',
   },
   {
@@ -98,7 +98,7 @@ export const MAIN_CHARACTERS: CharacterProfile[] = [
     roleLabel: '다정한 분위기 메이커',
     description:
       '삼인방 중 가장 말수가 많고 긍정적인 성격으로, 낯선 섬에서도 친구들을 살뜰히 챙기며 유대를 이어줍니다.',
-    imageUrl: '/assets/aistudio/_____37637ae0.webp',
+    imageUrl: `${import.meta.env.BASE_URL}assets/aistudio/_____37637ae0.webp`,
     frameBgClass: 'from-[#E6F2F8] to-[#D4EAF7] dark:from-[#182B47] dark:to-[#111E33]',
   },
   {
@@ -107,7 +107,7 @@ export const MAIN_CHARACTERS: CharacterProfile[] = [
     roleLabel: '자유분방한 직감파 조력자',
     description:
       '예측하기 힘든 행동파이자 뛰어난 직감의 소유자. 이번 ‘보수 100배 남쪽 섬 합숙’ 전단지를 처음 가져온 인물입니다.',
-    imageUrl: '/assets/aistudio/___4151024b.webp',
+    imageUrl: `${import.meta.env.BASE_URL}assets/aistudio/___4151024b.webp`,
     frameBgClass: 'from-[#FDF6DC] to-[#F9EBB8] dark:from-[#242B3D] dark:to-[#161F30]',
   },
 ];
@@ -204,7 +204,7 @@ export const SCENE_SLIDES: SceneSlide[] = [
     shortLabel: '합숙 초대장',
     title: '“보수 100배! 남쪽 섬 합숙 모집”',
     description: '우사기가 가져온 전단지 한 장이 평범하던 일상을 설레는 모험으로 바꾸어 놓습니다.',
-    imageUrl: '/assets/aistudio/1_d23bef06.webp',
+    imageUrl: `${import.meta.env.BASE_URL}assets/aistudio/1_d23bef06.webp`,
   },
   {
     id: 1,
@@ -213,7 +213,7 @@ export const SCENE_SLIDES: SceneSlide[] = [
     shortLabel: '섬의 해변',
     title: '에메랄드빛 해변과 달콤한 환영 만찬',
     description: '푸른 파도가 밀려오는 모래사장에서 맛보는 섬 한정 특선 요리와 디저트.',
-    imageUrl: '/assets/aistudio/2_980215c4.webp',
+    imageUrl: `${import.meta.env.BASE_URL}assets/aistudio/2_980215c4.webp`,
   },
   {
     id: 2,
@@ -222,7 +222,7 @@ export const SCENE_SLIDES: SceneSlide[] = [
     shortLabel: '세이렌의 노래',
     title: '보름달 아래 울려 퍼지는 세이렌의 노래',
     description: '고요한 밤바다에 울리는 아름다운 선율은 섬에 감춰진 오랜 기억을 깨웁니다.',
-    imageUrl: '/assets/aistudio/3_9cb0b00b.jpg',
+    imageUrl: `${import.meta.env.BASE_URL}assets/aistudio/3_9cb0b00b.jpg`,
   },
   {
     id: 3,
@@ -231,7 +231,7 @@ export const SCENE_SLIDES: SceneSlide[] = [
     shortLabel: '밤바다의 약속',
     title: '밤바다의 비밀과 맞잡은 작은 손',
     description: '두려움을 넘어 서로를 지키기 위해 내딛는 세 친구의 마지막 발걸음.',
-    imageUrl: '/assets/aistudio/4_c6aa75c8.png',
+    imageUrl: `${import.meta.env.BASE_URL}assets/aistudio/4_c6aa75c8.png`,
   },
 ];
 
