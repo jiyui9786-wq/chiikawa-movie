@@ -1,0 +1,8 @@
+{
+  "name": "극장판 치이카와: 인어 섬의 비밀",
+  "description": "20대 라이트 팬을 위한 《극장판 치이카와: 인어 섬의 비밀》 담백한 에디토리얼 홍보 웹페이지",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

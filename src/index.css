@@ -1,0 +1,186 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", sans-serif;
+  --font-editorial: "Gowun Dodum", "Noto Serif KR", serif;
+  --font-serif: "Noto Serif KR", serif;
+
+  --color-day-bg: #FDFBF7;
+  --color-day-card: #FFFFFF;
+  --color-day-sky: #E6F2F8;
+  --color-day-coral: #F28B82;
+  --color-day-mint: #5CC8B6;
+  --color-day-ink: #1E2530;
+  --color-day-muted: #475569;
+  --color-day-border: #EAE4D7;
+
+  --color-night-bg: #0E1726;
+  --color-night-card: #162238;
+  --color-night-indigo: #1B2840;
+  --color-night-gold: #F5D076;
+  --color-night-teal: #5CC8B6;
+  --color-night-ink: #F3F6FA;
+  --color-night-muted: #B4C2D6;
+  --color-night-border: #263654;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: #FDFBF7;
+    color: #1E2530;
+    transition: background-color 0.45s cubic-bezier(0.22, 1, 0.36, 1), color 0.45s ease;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  html.dark body {
+    background-color: #0E1726;
+    color: #F3F6FA;
+  }
+}
+
+.editorial-surface {
+  background-color: #FDFBF7;
+  background-image:
+    radial-gradient(1200px 580px at 88% -8%, rgba(118, 199, 232, 0.22), transparent 65%),
+    radial-gradient(900px 520px at 8% 35%, rgba(92, 200, 182, 0.14), transparent 65%),
+    radial-gradient(1000px 460px at 80% 92%, rgba(246, 223, 171, 0.34), transparent 70%),
+    linear-gradient(180deg, #FDFBF7 0%, #F5FAFC 48%, #FDF7EA 100%);
+}
+
+.dark .editorial-surface {
+  background-color: #0E1726;
+  background-image:
+    radial-gradient(1100px 560px at 85% -6%, rgba(245, 208, 118, 0.11), transparent 62%),
+    radial-gradient(920px 520px at 10% 40%, rgba(92, 200, 182, 0.11), transparent 65%),
+    radial-gradient(1000px 500px at 75% 96%, rgba(28, 56, 94, 0.55), transparent 70%),
+    linear-gradient(180deg, #09111E 0%, #0E1726 48%, #13223A 100%);
+}
+
+@keyframes gentleFloat {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+@keyframes waveBar {
+  0%, 100% {
+    transform: scaleY(0.28);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+@keyframes fadeSlideIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes islandTwinkle {
+  0%, 100% {
+    opacity: 0.25;
+    transform: scale(0.85);
+  }
+  50% {
+    opacity: 0.9;
+    transform: scale(1.2);
+  }
+}
+
+.animate-float-slow {
+  animation: gentleFloat 4.5s ease-in-out infinite;
+}
+
+.island-twinkle {
+  animation: islandTwinkle 3.8s ease-in-out infinite;
+}
+
+.audio-bar {
+  transform-origin: bottom;
+  animation: waveBar 1.1s ease-in-out infinite;
+  animation-play-state: paused;
+}
+
+.audio-playing .audio-bar {
+  animation-play-state: running;
+}
+
+.tab-animate {
+  animation: fadeSlideIn 0.3s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.spoiler-masked {
+  filter: blur(6.5px);
+  user-select: none;
+  transition: filter 0.3s ease;
+}
+
+.spoiler-unmasked {
+  filter: blur(0);
+  user-select: auto;
+  transition: filter 0.3s ease;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.ticket-notch {
+  position: relative;
+}
+
+.ticket-notch::before,
+.ticket-notch::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  width: 20px;
+  height: 20px;
+  border-radius: 9999px;
+  transform: translateY(-50%);
+  background-color: #FDFBF7;
+  border: 1px solid #EAE4D7;
+}
+
+.dark .ticket-notch::before,
+.dark .ticket-notch::after {
+  background-color: #0E1726;
+  border-color: #263654;
+}
+
+.ticket-notch::before {
+  left: -11px;
+}
+
+.ticket-notch::after {
+  right: -11px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-float-slow,
+  .island-twinkle,
+  .audio-bar,
+  .tab-animate {
+    animation: none !important;
+  }
+}
